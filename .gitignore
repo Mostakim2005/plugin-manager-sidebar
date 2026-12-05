@@ -21,4 +21,8 @@ data.json
 # Exclude macOS Finder (System Explorer) View States
 .DS_Store
 
+# CI failure reports and temporary logs
+.ci-logs/
+.ci-report/
+
 # Allow live runtime bundle
